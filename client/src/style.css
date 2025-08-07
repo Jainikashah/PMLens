@@ -1,0 +1,278 @@
+:root {
+  font-family: system-ui, -apple-system, sans-serif !important;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background: #fbfbfb;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+/* * {
+  transition: all 5s ease !important;
+} */
+html{
+  scrollbar-width: none;
+}
+body {
+  margin: 0 auto;
+  padding: 0 0;
+  text-align: center;
+}
+
+/* display */
+.d-flex{
+  display: flex;
+}
+.flex-end{
+  justify-content: end;
+}
+.gap-1{
+  gap: 1rem
+}
+.align-items-center{
+  align-items: center;
+}
+.justify-content-center{
+  justify-content: center;
+}
+.justify-content-between{
+  justify-content: space-between;
+}
+
+/* list */
+
+li {
+  list-style-type: none;
+}
+.cursor-pointer{
+  cursor: pointer;
+}
+
+/* margin */
+.mt-2{
+  margin-top: 2rem;
+}
+.mt-3{
+  margin-top: 3rem;
+}
+.mr-3{
+  margin-right: 3rem;
+}
+.ml-1{
+  margin-left: 1rem;
+}
+.mt-02{
+  margin-top: 2px !important;
+}
+.mt-05{
+  margin-top: 5px !important;
+}
+.mb-05{
+  margin-bottom: 5px;
+}
+.ml-05{
+  margin-left: 5px !important;
+}
+.mr-1{
+  margin-right: 1rem !important;
+}
+.mr-2{
+  margin-right: 2rem !important;
+}
+.m-0{
+  margin: 0;
+}
+
+/* padding */
+.p-0{
+  padding: 0 !important;
+}
+.pt-0{
+  padding-top: 0 !important
+}
+.pr-5{
+  padding-right: 5rem;
+}
+.pl-010{
+  padding-left: 10px;
+}
+
+/* width */
+.w-83 {
+  width: 83.5% !important;
+}
+/* width */
+.w-80 {
+  width: 75% !important;
+  transition: width 0s ease-in-out;
+}
+.w-60{
+  width: 60%
+}
+.w-100{
+  width: 100%;
+  transition: width 0.1 ease;
+}
+.w-95{
+  width: 95%
+}
+
+.with-100{
+  width: 100%;
+  transition: width .3s ease-in !important;
+}
+
+.wh-12{
+  width: 12px !important;
+  height: 12px !important;
+}
+
+
+/* height */
+.h-100{
+  height: 100%;
+}
+.h-50{
+  height: 50%;
+}
+
+/* datepicker */ 
+.date-label {
+  position: absolute;
+  top: 0;
+  right: 0;
+  font-size: 0.8rem;
+  color: #888;
+}
+
+
+/* textbox */
+.line-input, .line-input:focus-visible {
+  border-top: 0 !important;
+  border-left: 0 !important;
+  border-right: 0 !important;
+  border-radius: 0 !important;
+  border-bottom: 1px solid grey;
+  width: 100%;
+  outline: none;
+}
+.line-input:focus-visible{
+    border-bottom: 2px solid #205781;
+}
+
+.text-nowrap {
+  text-wrap: nowrap
+} 
+
+
+/* checkbox */
+input[type="checkbox"]{
+  width: 16px;
+  height: 16px;
+  accent-color: #205781;  
+}
+
+
+/* button */
+.primary-button {
+  padding: 0.6rem 1.2rem;
+  background-color: #0f2b41; /* dark blue */
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.primary-button:hover {
+  background-color: #143957;
+}
+
+.primary-button:active {
+  transform: scale(0.97);
+}
+
+.primary-button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+
+.secondary-button {
+  padding: 0.6rem 1rem;
+  background-color: #ededee; /* light grey */
+  color: #333;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border: 1px solid #8d8b8b;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.secondary-button:hover {
+  background-color: #d4d5d7;
+}
+
+.secondary-button:active {
+  transform: scale(0.97);
+}
+
+.secondary-button:disabled {
+  background-color: #f0f0f0;
+  color: #999;
+  border-color: #ddd;
+  cursor: not-allowed;
+}
+
+
+/* border */
+.border-top{
+  border-top: 1px solid lightgray;
+}
+
+/* alignment */
+.text-center{
+  text-align: center !important;
+}
+.text-right{
+  text-align: right;
+}
+/* background */
+.light-bg{
+  background-color: #fff !important;
+}
+
+.bg-grey{
+  background-color: #e4e5e7;
+}
+
+/* text color */
+.text-danger{
+  color: rgb(206, 6, 6);
+}
+.text-dark{
+  color: rgb(41, 41, 41)
+}
+
+/* links */
+.link{
+  color: rgb(204, 11, 11);
+  text-decoration: underline;
+}
+/* disabled */
+.disabled{
+  background-color: rgb(255, 254, 254);
+  pointer-events: none;
+}
+
+/* font size */
+.fs-08{
+  font-size: .8rem;
+}
